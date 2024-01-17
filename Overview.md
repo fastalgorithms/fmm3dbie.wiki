@@ -21,7 +21,7 @@ If you have an existing fork, we recommend updating it to the current master bra
 a. Add fmm3dbie and call it ``upstream``
 
 ```
-git remote add upstream https://gitlab.com/fastalgorithms/fmm3dbie.git
+git remote add upstream https://github.com/fastalgorithms/fmm3dbie.git
 ```
 
 b. Fetch all branches of remote fmm3dbie
