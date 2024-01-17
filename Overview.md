@@ -6,7 +6,7 @@ We don't like process, but it's necessary for coordinating a development team. W
 *  uses consistent coding style
 *  documented
 
-**1. Create an issue on Gitlab**
+**1. Create an issue on GitHub**
 ---------------------------------
 
 Issues should be focused and have limited scope. Each issue should conceptually be one thing. It is common for a project to spawn multiple issues. It is also common to have to start work on one issue and then generate multiple issues. Use your best judgement, but in most cases, smaller issues are better than bigger issues.
